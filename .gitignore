@@ -1,0 +1,9 @@
+# Editor temp files
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Lua cache (some tools create these)
+luac.out
+*.luac
